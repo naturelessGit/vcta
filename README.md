@@ -1,4 +1,4 @@
-# Transfer — File sharing demo
+# Transfer — File sharing
 
 Run locally:
 
@@ -8,4 +8,3 @@ Run locally:
 Open http://localhost:3000
 
 have fun or smth idk lol
-# vcta
